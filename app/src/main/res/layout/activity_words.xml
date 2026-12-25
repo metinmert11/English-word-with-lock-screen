@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="64dp"
+        android:gravity="center_vertical"
+        android:paddingHorizontal="12dp">
+
+        <ImageButton
+            android:id="@+id/button_back"
+            style="@style/IconButton"
+            android:contentDescription="@string/back"
+            android:src="@drawable/ic_back" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="4dp"
+            android:layout_weight="1"
+            android:accessibilityHeading="true"
+            android:text="@string/words"
+            android:textColor="@color/ink"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <ImageButton
+            android:id="@+id/button_add"
+            style="@style/IconButton"
+            android:contentDescription="@string/add_word"
+            android:src="@drawable/ic_add" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/summary"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingHorizontal="24dp"
+        android:paddingBottom="12dp"
+        android:textColor="@color/muted"
+        android:textSize="16sp" />
+
+    <TextView
+        android:id="@+id/lock_levels"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"
+        android:background="?android:attr/selectableItemBackground"
+        android:drawableEnd="@drawable/ic_edit"
+        android:drawableTint="@color/accent_text"
+        android:gravity="center_vertical"
+        android:minHeight="48dp"
+        android:paddingHorizontal="24dp"
+        android:textColor="@color/ink"
+        android:textSize="16sp" />
+
+    <EditText
+        android:id="@+id/search"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="24dp"
+        android:layout_marginBottom="8dp"
+        android:background="@drawable/bg_button_tonal"
+        android:hint="@string/search"
+        android:imeOptions="actionDone"
+        android:inputType="textNoSuggestions"
+        android:minHeight="56dp"
+        android:paddingHorizontal="20dp"
+        android:textColor="@color/ink"
+        android:textColorHint="@color/muted"
+        android:textSize="16sp" />
+
+    <HorizontalScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:clipToPadding="false"
+        android:paddingHorizontal="20dp"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <CheckBox
+                android:id="@+id/filter_a2"
+                style="@style/FilterChip"
+                android:text="A2" />
+
+            <CheckBox
+                android:id="@+id/filter_b1"
+                style="@style/FilterChip"
+                android:text="B1" />
+
+            <CheckBox
+                android:id="@+id/filter_b2"
+                style="@style/FilterChip"
+                android:text="B2" />
+
+            <CheckBox
+                android:id="@+id/filter_c1"
+                style="@style/FilterChip"
+                android:text="C1" />
+
+            <CheckBox
+                android:id="@+id/filter_own"
+                style="@style/FilterChip"
+                android:text="@string/filter_own" />
+        </LinearLayout>
+    </HorizontalScrollView>
+
+    <HorizontalScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:clipToPadding="false"
+        android:paddingHorizontal="20dp"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <CheckBox
+                android:id="@+id/filter_waiting"
+                style="@style/FilterChip"
+                android:text="@string/stage_waiting" />
+
+            <CheckBox
+                android:id="@+id/filter_learning"
+                style="@style/FilterChip"
+                android:text="@string/stage_learning" />
+
+            <CheckBox
+                android:id="@+id/filter_learned"
+                style="@style/FilterChip"
+                android:text="@string/stage_learned" />
+        </LinearLayout>
+    </HorizontalScrollView>
+
+    <TextView
+        android:id="@+id/no_result"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="24dp"
+        android:text="@string/no_result"
+        android:textColor="@color/muted"
+        android:textSize="16sp"
+        android:visibility="gone" />
+
+    <ListView
+        android:id="@+id/list"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clipToPadding="false"
+        android:divider="@null"
+        android:fastScrollEnabled="true"
+        android:paddingBottom="24dp" />
+</LinearLayout>

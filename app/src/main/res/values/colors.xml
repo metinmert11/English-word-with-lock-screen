@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">#F5F3EE</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_back">#E7E3D9</color>
+    <color name="ink">#1B1D22</color>
+    <color name="muted">#5C606A</color>
+    <color name="accent">#FFB938</color>
+    <color name="on_accent">#1B1D22</color>
+    <color name="accent_text">#7A5200</color>
+    <color name="again">#B3401F</color>
+    <color name="know">#1F7A4D</color>
+    <color name="ripple">#331B1D22</color>
+
+    <!-- Kilit kartı her temada koyu. -->
+    <color name="lock_surface">#F0171A1F</color>
+    <color name="lock_ink">#F3F1EC</color>
+    <color name="lock_muted">#B4B8C1</color>
+    <color name="lock_accent">#FFC861</color>
+</resources>
